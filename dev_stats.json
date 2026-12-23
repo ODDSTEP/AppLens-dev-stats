@@ -1,11 +1,11 @@
 {
   "project": "应用洞察",
   "repo": "https://github.com/ODDSTEP/AppLens",
-  "generated_at": "2026-12-23 19:45",
+  "generated_at": "2026-12-23 19:49",
   "code": {
     "main": {
       "files": 74,
-      "lines": 11697
+      "lines": 11696
     },
     "test": {
       "files": 12,
@@ -14,8 +14,16 @@
     "test_cases": 61
   },
   "core_lines": 2216,
-  "versions_count": 9,
+  "versions_count": 10,
   "versions": [
+    {
+      "version": "1.2.2",
+      "date": "2026-12-23",
+      "points": [
+        "应用图标重新构图：主体（圆盘 + 光晕整体）占画布约 99%（原 93%），桌面显示更大更饱满；外缘保留柔和淡出，四边 alpha=0；各密度启动图标与自适应前景同步更新"
+      ],
+      "summary": "应用图标重新构图：主体（圆盘 + 光晕整体）占画布约 99%（原 93%），桌面显示更大更饱满；外缘保留柔和淡出，四边 alpha=0；各密度启动图标与自适应前景同步更新"
+    },
     {
       "version": "1.2.1",
       "date": "2026-12-23",
@@ -112,11 +120,11 @@
       "summary": "首个可构建版本：应用信息（基本信息 / 数据 / 安装升级 / 签名 / 权限 / 组件）、APK 安装包解析、图标提取与 512×512 高清放大、USM 锐化、PNG/WebP/JPEG/ICO 导出、SVG 四阶段描摹"
     }
   ],
-  "commits": 2,
-  "user_messages": 15,
-  "tool_calls": 380,
+  "commits": 3,
+  "user_messages": 16,
+  "tool_calls": 392,
   "dev_days": 1,
   "first_at": "2026-12-23 09:28",
-  "last_at": "2026-12-23 19:28",
-  "span_hours": 10.0
+  "last_at": "2026-12-23 19:46",
+  "span_hours": 10.3
 }
